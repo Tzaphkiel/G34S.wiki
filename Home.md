@@ -1,2 +1,2 @@
-[Terminology](Terminology)
-[Fitness calculation](FitnessCalculation)
+* [Terminology](Terminology)
+* [Fitness calculation](FitnessCalculation)
