@@ -9,6 +9,6 @@
   * **Mutation** : Each gene in the chromosome is given a small chance of being changed
 * Squash:
   * **Match** : a game between two players
-  * **Grid** : a list of Match organized by Court and Time
-  * **Court** : a place to play a match that has Time slots
-  * **Time-slot** : a time span of a specific Court where players can have a Match
+  * **Grid** : a list of Match organized by Court and Timeslot
+  * **Court** : a place to play a match that has Timeslots
+  * **Timeslot** : a time span of a specific Court where players can have a Match
