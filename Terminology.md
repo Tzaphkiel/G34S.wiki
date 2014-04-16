@@ -3,7 +3,7 @@
   * **Individual** : represents a Grid - they are sometimes called Chromosome
   * **Gene** : represents a Match
   * **Offspring** : is the product of a crossover between two selected individuals swapping their gene(s)
-* Genetic - primary operators *Govern a population - producing offsprings*: 
+* Genetic - primary operators (*Govern a population - producing offsprings*): 
   * **Replication** : the chromosome (or Individual) is merely reproduced unchanged
   * **Crossover** : involves the mixing/mating of two chromosomes (or Individuals) by swapping a first and last part of their chromosome based on a split position
   * **Mutation** : Each gene in the chromosome is given a small chance of being changed
