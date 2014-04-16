@@ -11,4 +11,5 @@
   * **Grid** : a list of Match organized by Court and Timeslot
   * **Court** : a place to play a match that has Timeslots
   * **Timeslot** : a time span of a specific Court where players can have a Match
-  * **Match** : a game between two players
+  * **Match** : a game between two players on a specific Court at a specific Timeslot
+  * **Player** : a person participating to a Match with another Player on a specific Court at a specific Timeslot
