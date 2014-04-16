@@ -1,8 +1,12 @@
-* Genetic:
+* Genetic - naming:
   * **Population** : represents the group of individuals
-  * **Individuals** : represents the Grids - they are sometimes called Genomes
-  * **Genes** : represents the matches - They are subject to mutations and can crossed-over with another Gene
-  * **Offspring** : product of a cross-over between two selected individuals swapping Genes in their Genome
+  * **Individual** : represents a Grid - they are sometimes called Chromosome
+  * **Gene** : represents a Match
+  * **Offspring** : is the product of a crossover between two selected individuals swapping their gene(s)
+* Genetic - primary operators *Govern a population - producing offsprings*: 
+  * **Replication** : the chromosome (or Individual) is merely reproduced unchanged
+  * **Crossover** : involves the mixing/mating of two chromosomes (or Individuals) by swapping a first and last part of their chromosome based on a split position
+  * **Mutation** : Each gene in the chromosome is given a small chance of being changed
 * Squash:
   * **Match** : a game between two players
   * **Grid** : a list of Match organized by Court and Time
