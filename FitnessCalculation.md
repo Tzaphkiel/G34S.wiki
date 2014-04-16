@@ -1,16 +1,21 @@
-* Match fitness
-  * if the players are meant to play together
-  * if the time corresponds to demands
-* Population / Grid fitness
-  * if the matches do not overlap
-  * if the courts are filled properly without gaps
+NB: *The scoring starts at zero (0) and increases by the weight of the feature within the Genome.*
 
+**Fitness calculations for a Grid:** 
+* check for court time gaps
+* check for unique time slot utilization
+* check that a player is not playing on two courts at the same time slot
+* check that the player is playing at least the number of required games and no more
+* minimize court count: *(for each time slot in the Court)*
+  * + FITNESS(match)
+  * ??clever count of court occupation??
+* minimize time slots: *(for each time slot in the Court)*
+  * + FITNESS(match)
+  * ???
 
-NB: *The scoring starts at zero (0) and increases by one times the weight of the feature (Gene).*
 
 **Fitness calculations for a Match:**
-* +1*W_OPPONENT : player one wants to play with player two (preferred opponents)
-* +1*W_OPPONENT : player two wants to play with player one (preferred opponents)
-* +1 : extra point if both players want to play each other (ATT: both players must be different)!
+* +W_TIME_MATCH : player plays early or late according to his requirement
+* +W_OPPONENT : player one wants to play with player two (preferred opponents)
+* +W_OPPONENT : player two wants to play with player one (preferred opponents)
+* +W_BOTH_OPPONENT : extra point if both players want to play each other (ATT: both players must be different)!
 
-**Fitness calculations for a Grid:**
