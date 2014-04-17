@@ -18,7 +18,9 @@ start(chromosomes, theta, Pco, Pmut, L);
 
 
 
-
+/**
+ *
+ */
 function start(chromosomes) {
   // next generation population
   var nextGenChromosomes;
@@ -26,20 +28,10 @@ function start(chromosomes) {
   // fitness associative array {chromosome : fitness, ...}
   var chromosomeByFitness = {};
   var generation = 0;
+  var offspring;
   highestFitness = 0;
   do {
-    //-- calculate fitness of chromosomes
-    for (var i=0;i<chromosomes.length;i++) {
-      var offspring;
-      var chromosome = chromosomes[i];
-      var fitness = calcFitness(chromosome);
-      if (fitness > highestFitness)
-        highestFitness = fitness;
-      chromosomeByFitness[chromosome] = fitness;
-    }
-
-    //-- rank them
-    chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
+    var highestFitness = calcPopulationFitness(chromosomes, chromosomeByFitness);
 
     //-- generate offsprings
     nextGenChromosomes = []
@@ -47,11 +39,11 @@ function start(chromosomes) {
     do {
       //-- select two chromosomes from top 10% of population
       var fittestRange = L*0.1;
-      var c1Index=Math.floor((Math.random()*fittestRange)+1);
-      var c2Index=Math.floor((Math.random()*fittestRange)+1);
+      var c1Index=Math.floor((Math.random()*fittestRange));
+      var c2Index=Math.floor((Math.random()*fittestRange));
       
       while (c2Index == c1Index) {
-        c2Index = Math.floor((Math.random()*fittestRange)+1);
+        c2Index = Math.floor((Math.random()*fittestRange));
       }
 
       var pCrossover = Math.random();
@@ -70,6 +62,29 @@ function start(chromosomes) {
     chromosomes =   nextGenChromosomes;
   } while (highestFitness < theta);
 
+  // re-calculate fitness as we are in the next generation already when we exit loop
+  var highestFitness = calcPopulationFitness(chromosomes, chromosomeByFitness);
   return chromosomes[0];
+}
+
+
+/**
+ *
+ */
+function calcPopulationFitness(chromosomes, chromosomeByFitness){
+  var highestFitness = 0;
+  //-- calculate fitness of chromosomes
+  for (var i=0;i<chromosomes.length;i++) {
+    var chromosome = chromosomes[i];
+    var fitness = calcFitness(chromosome);
+    if (fitness > highestFitness)
+      highestFitness = fitness;
+    chromosomeByFitness[chromosome] = fitness;
+  }
+
+  //-- rank them
+  chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
+
+  return highestFitness;
 }
 ```
