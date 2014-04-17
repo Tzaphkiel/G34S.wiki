@@ -28,4 +28,4 @@ invalid = {'110', '111'}
 # NB: player one is '000'
 ```
 
-### full representation for the grid:
+### Full representation for the grid:
