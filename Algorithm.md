@@ -1,4 +1,5 @@
 ```javascript
+
 // criterion score (end condition)
 var theta = 10;
 // Crossover rate
@@ -7,9 +8,15 @@ var Pco  = 0.05;
 var Pmut = 0.01;
 // Population size
 var L = 1000;
+var features = {
+  court: {pos: 0, name: 'Court', max: 4, lastValid: 11b},
+  Player1: {pos: 1, name: 'Player 1', max: 7, lastValid: 110b},
+  player2: {pos: 2, name: 'Player 2', max: 7, lastValid: 110b},
+  timeslot: {pos: 3, name: 'Timeslot', max: 6, lastValid: 101b}
+};
 // Chromosomes
 var chromosomes = new Array();
-initChromosomes(chromosomes, L);
+initChromosomes(chromosomes, L, features);
 
 //-- begin processing
 start(chromosomes, theta, Pco, Pmut, L);
@@ -89,6 +96,20 @@ function calcPopulationFitness(chromosomes, chromosomeByFitness){
 /** 
  *
  */
+function chromosomeValid(chromosome) {
+  var chromosomeFeatures = extractFeatures(chromosome);
+  for (feature in chromosomeFeatures){
+    if (chromosomeFeatures[feature] > FEATURES_LIMIT[feature]) {
+      return false;
+    }
+  }
+  return true
+}
+
+
+/** 
+ *
+ */
 function calcFitness(chromosome) {
   var score = 0;
 
@@ -101,7 +122,8 @@ function calcFitness(chromosome) {
 /** 
  *
  */
-function initChromosomes(chromosomes, L) {
+function initChromosomes(chromosomes, L, features) {
+  // TODO calculate FEATURES_LIMIT and init !
   for (var i=0;i<L;i++){
     chromosomes[i] = '1000101011101011'; // must be done randomly !
   }
