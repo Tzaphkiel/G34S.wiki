@@ -27,6 +27,7 @@ There are thus 2 invalid combinations:
 invalid = {'110', '111'}
 # NB: player one is '000'
 ```
+These combinations need to be excluded whenever a new chromosome appears!
 
 ### Full representation for the grid:
 The inputs are the following:
