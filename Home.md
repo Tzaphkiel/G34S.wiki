@@ -1,4 +1,5 @@
 * [Terminology](Terminology)
+* [Feature (Gene) translation into Bitfield](Feature (Gene) translation into Bitfield)
 * [Fitness calculation](FitnessCalculation)
 * [Inputs](Inputs)
 * [Outputs](Outputs)
