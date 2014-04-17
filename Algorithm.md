@@ -1,4 +1,4 @@
-```javascript
+
 // criterion score (end condition)
 var theta = 10;
 // Crossover rate
@@ -10,25 +10,62 @@ var L = 1000;
 // Chromosomes
 var chromosomes = [];
 initChromosomes(chromosomes);
-// fitness associative array
-var chromosomeByFitness;
 
 //-- begin processing
-chromosomeByFitness = {};
-for (var i=0;i<chromosomes.length;i++) {
-  var chromosome = chromosomes[i];
-  chromosomeByFitness[chromosome] = calcFitness(chromosome);
-  // rank them
-  chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
+start(chromosomes, theta, Pco, Pmut, L);
 
-  // select two chromosomes with highest score (top 10% only)
-  var c1Index=-1;
-  var c2Index=-1;
-  c1Index = random()*L*0.1;
-  do
-    c2Index = random()*L*0.1;
-  while (c2Index == c1Index);
 
-  
+
+
+
+function start(chromosomes) {
+  // next generation population
+  var nextGenChromosomes;
+  var offspringCount;
+  // fitness associative array {chromosome : fitness, ...}
+  var chromosomeByFitness = {};
+
+  highestFitness = 0;
+  do {
+    //-- calculate fitness of chromosomes
+    for (var i=0;i<chromosomes.length;i++) {
+      var offspring;
+      var chromosome = chromosomes[i];
+      var fitness = calcFitness(chromosome);
+      if (fitness > highestFitness)
+        highestFitness = fitness;
+      chromosomeByFitness[chromosome] = fitness;
+    }
+    
+    //-- rank them
+    chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
+
+    //-- generate offsprings
+    nextGenChromosomes = []
+    offspringCount =0
+    do {
+      //-- select two chromosomes from top 10% of population
+      var fittestRange = L*0.1;
+      var c1Index=Math.floor((Math.random()*fittestRange)+1);
+      var c2Index=Math.floor((Math.random()*fittestRange)+1);
+      
+      while (c2Index == c1Index) {
+        c2Index = Math.floor((Math.random()*fittestRange)+1);
+      }
+
+      var pCrossover = Math.random();
+      if (pCrossover > Pco) {
+        offspring = crossOver(chromosomes, c1Index, c2Index);
+      }
+      else {
+        offSpring = mutate(chromosomes, c1Index, Pmut);
+      }
+
+      offspringCount++;
+      nextGenChromosomes.push(offSpring);
+    } while (offspringCount < L);
+    chromosomes =   nextGenChromosomes;
+  } while (highestFitness < theta);
+
+  return chromosomes[0];
 }
-```
