@@ -1,4 +1,4 @@
-
+```javascript
 // criterion score (end condition)
 var theta = 10;
 // Crossover rate
@@ -69,3 +69,4 @@ function start(chromosomes) {
 
   return chromosomes[0];
 }
+```
