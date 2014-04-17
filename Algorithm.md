@@ -1,5 +1,4 @@
 ```javascript
-
 // criterion score (end condition)
 var theta = 10;
 // Crossover rate
@@ -9,13 +8,11 @@ var Pmut = 0.01;
 // Population size
 var L = 1000;
 // Chromosomes
-var chromosomes = [];
-initChromosomes(chromosomes);
+var chromosomes = new Array();
+initChromosomes(chromosomes, L);
 
 //-- begin processing
 start(chromosomes, theta, Pco, Pmut, L);
-
-
 
 
 /**
@@ -59,7 +56,7 @@ function start(chromosomes) {
       offspringCount++;
       generation++;
     } while (offspringCount < L);
-    chromosomes =   nextGenChromosomes;
+    chromosomes = nextGenChromosomes;
   } while (highestFitness < theta);
 
   // re-calculate fitness as we are in the next generation already when we exit loop
@@ -86,5 +83,27 @@ function calcPopulationFitness(chromosomes, chromosomeByFitness){
   chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
 
   return highestFitness;
+}
+
+
+/** 
+ *
+ */
+function calcFitness(chromosome) {
+  var score = 0;
+
+  //TODO calculate the score 
+
+  return score;
+}
+
+
+/** 
+ *
+ */
+function initChromosomes(chromosomes, L) {
+  for (var i=0;i<L;i++){
+    chromosomes[i] = '1000101011101011'; // must be done randomly !
+  }
 }
 ```
