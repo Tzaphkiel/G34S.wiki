@@ -1,4 +1,5 @@
 ```javascript
+
 // criterion score (end condition)
 var theta = 10;
 // Crossover rate
@@ -24,7 +25,7 @@ function start(chromosomes) {
   var offspringCount;
   // fitness associative array {chromosome : fitness, ...}
   var chromosomeByFitness = {};
-
+  var generation = 0;
   highestFitness = 0;
   do {
     //-- calculate fitness of chromosomes
@@ -36,7 +37,7 @@ function start(chromosomes) {
         highestFitness = fitness;
       chromosomeByFitness[chromosome] = fitness;
     }
-    
+
     //-- rank them
     chromosomes.sort(function(c1,c2) {return chromosomeByFitness[c2]-chromosomeByFitness[c1];});
 
@@ -61,8 +62,10 @@ function start(chromosomes) {
         offSpring = mutate(chromosomes, c1Index, Pmut);
       }
 
-      offspringCount++;
+      //-- add to next generation's population
       nextGenChromosomes.push(offSpring);
+      offspringCount++;
+      generation++;
     } while (offspringCount < L);
     chromosomes =   nextGenChromosomes;
   } while (highestFitness < theta);
