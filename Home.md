@@ -3,3 +3,4 @@
 * [Fitness calculation](FitnessCalculation)
 * [Inputs](Inputs)
 * [Outputs](Outputs)
+* [Algorithm](Algorithm)
