@@ -29,3 +29,27 @@ invalid = {'110', '111'}
 ```
 
 ### Full representation for the grid:
+The inputs are the following:
+* number of Courts (e.g.: 4)
+* number of timeslots (e.g.: 6)
+* number of players (e.g.: 7)
+
+That makes for a chromosome size of 11 with 4 features:
+* feature 0 : Player 1 : 3 sig. bits, highest valid: 110
+* feature 1 : Player 2 : 3 sig. bits, highest valid: 110
+* feature 2 : Court    : 2 sig. bits, highest valid:  11
+* feature 3 : Timeslot : 3 sig. bits, highest valid: 101
+
+Below are example bitfields:
+```javascript
+# 010 111 (invalid) 10 101
+invalid='01011110101'
+# 100 010 01 001
+p5_p3_c2_t2='10001001001'
+```
+
+An alternate representation would be one bit per feature value (but that would create too big a field...
+```
+# [000] [000] [0000] [000000]
+# p1    p2    Court  Timeslot
+```
