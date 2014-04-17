@@ -1,4 +1,4 @@
-**Representation using bitfield**:
+### Representation using bitfield:
 
 Number of Court:= N
 
@@ -12,7 +12,7 @@ This equation is valid for any feature.
 
 **NB:** if the number of distinct elements in the feature is not a power of two, some bit combination will be invalid*
 
-**Invalid combinations**:
+### Invalid combinations:
 
 Suppose we have to map 6 players into a bitfield, using the formula above we would get:
 ```javascript 
@@ -27,3 +27,5 @@ There are thus 2 invalid combinations:
 invalid = {'110', '111'}
 # NB: player one is '000'
 ```
+
+### full representation for the grid:
