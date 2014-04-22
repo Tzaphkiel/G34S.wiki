@@ -14,10 +14,13 @@ This equation is valid for any feature.
 ### Invalid combinations:
 
 Suppose we have to map 6 players into a bitfield, using the formula above we would get:
-```javascript 
+```javascript
+# number of players
 N=6
+# number of bitfields to represent them
 ceil((log(N)/log(2))
 3
+# total number of combinations possible
 pow(2,3)
 8
 ```
