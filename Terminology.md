@@ -1,6 +1,7 @@
 * Genetic - naming:
   * **Population** : represents the group of individuals
-  * **Individual** : represents a Grid - they are sometimes called Chromosome
+  * **Individual** : represents a Grid - a set of Chromosomes
+  * **Chromosome** : represents a particular combination of 2 Players in a specific Timeslot (i.e.: on one Court)
   * **Gene** : represents a Match
   * **Offspring** : is the product of a crossover between two selected individuals swapping their gene(s)
 * Genetic - primary operators (*Govern a population - producing offsprings*): 
