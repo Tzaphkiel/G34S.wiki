@@ -32,6 +32,7 @@ invalid = {'110', '111'}
 These combinations need to be excluded whenever a new chromosome appears!
 
 ### Full representation for the grid:
+#### One chromosome
 The inputs are the following:
 * number of Courts (e.g.: 4)
 * number of timeslots (e.g.: 6) - they start at 8pm
@@ -56,7 +57,7 @@ An alternate representation would be one bit per feature value (but that would c
 # [000] [000] [0000] [000000]
 # p1    p2    Court  Timeslot
 ```
-
+#### Full grid (or being)
 Now a grid is actually represented by a being composed of multiple chromosomes. In the example above, it would be represented by `num(Timeslot)*num(Court)=6*4=24` chromosomes.
 
 *The optimal solution is one where all these chromosomes are 'placed' in appropriate distinct Timeslots with players wishing to play together at their preferred time and not having multiple games to play at the same time or with themselves...*
