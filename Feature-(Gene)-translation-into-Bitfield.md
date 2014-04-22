@@ -1,9 +1,8 @@
-### Representation using bitfield:
+### Feature representation using a bitfield:
+Consider **N** to be the number of Courts in the following example:
 
-Number of Court:= N
-
-* 2 Courts can be represented by 1 bit : [x]  where x := {1|0}
-* 4 Courts can be represented by a 2 bitfield : [xx] where x :={1|0}
+* 2 Courts can be represented by 1 bit : [x]  where x := {0|1}
+* 4 Courts can be represented by a 2 bitfield : [xx] where x :={0|1}
 * 2<sup>N</sup> bitfield represents N Courts, therefore: 
 ```javascript
 numBits = ceil(log(N) / log(2))
