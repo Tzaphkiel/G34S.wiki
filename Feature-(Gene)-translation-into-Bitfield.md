@@ -9,7 +9,7 @@ numBits = ceil(log(N) / log(2))
 ```
 This equation is valid for any feature.
 
-**NB:** if the number of distinct elements in the feature is not a power of two, some bit combination will be invalid*
+**NB:** if the number of distinct elements in the feature is not a power of two, some bit combination will be invalid !
 
 ### Invalid combinations:
 
