@@ -1,5 +1,5 @@
 * Genetic - naming:
-  * **Population** : represents the group of individuals
+  * **Population** : represents the group of Individuals
   * **Individual** : represents a set of Chromosomes
   * **Chromosome** : represents a particular combination of 2 Players in a specific Timeslot (i.e.: on one Court)
   * **Gene** : represents a Match
