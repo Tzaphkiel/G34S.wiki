@@ -59,5 +59,3 @@ An alternate representation would be one bit per feature value (but that would c
 ```
 #### Full grid (or Individual)
 A grid is represented as an Individual that is composed of multiple chromosomes. In the example above, it would be represented by `num(Timeslot)*num(Court) = 6*4 = 24` chromosomes.
-
-*The optimal solution is one where all these chromosomes are 'placed' in appropriate distinct Timeslots with players wishing to play together at their preferred time and not having multiple games to play at the same time or with themselves...*
