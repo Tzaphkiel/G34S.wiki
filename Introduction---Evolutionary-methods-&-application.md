@@ -4,7 +4,7 @@
   * **Chromosome** : is a combination of Genes
   * **Gene** : represents a property of an individual
   * **Offspring** : or child is the product of a crossover between two randomly (but highly ranked) selected individuals swapping some of their Gene(s)
-  * **Next generation** : is the stochastically altered current population
+  * **Next generation** : is the current population after it is stochastically altered 
 * Genetic - operators: 
   * **Replication** : the process of reproducing (unchanged) a given chromosome of an individual
   * **Crossover** : involves the mixing/mating of two chromosomes by swapping two sections their chromosome based on a split position (???at Gene boundary or not ???)
