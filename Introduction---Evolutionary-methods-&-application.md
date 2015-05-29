@@ -1,8 +1,8 @@
 * Genetic - terminology:
   * **Population** : is a group of Individuals
   * **Individual** : is represented by a set of Chromosomes
-  * **Chromosome** : is a combination of Genes
-  * **Gene** : represents a property of an individual
+  * **Chromosome** : Genes are packaged in bundles called Chromosomes
+  * **Gene** : are coded instructions; It could be said that they represents a property/function of an individual
   * **Offspring** : or child is the product of a crossover between two randomly (but highly ranked) selected individuals swapping some of their Gene(s)
   * **Next generation** : is the current population after it is stochastically altered 
 * Genetic - operators: 
