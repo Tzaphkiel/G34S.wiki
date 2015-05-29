@@ -52,7 +52,7 @@ invalid='01011110101'
 p5_p3_c2_t2='10001001001'
 ```
 
-An alternate representation would be one bit per feature value (but that would create too big a field...
+An alternate representation would be one bit per feature value (but that would create too big a field too quickly...
 ```
 # [000] [000] [0000] [000000]
 # p1    p2    Court  Timeslot
