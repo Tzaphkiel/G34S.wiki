@@ -3,7 +3,7 @@
   * **Individual** : is represented by a set of Chromosomes
   * **Chromosome** : is a combination of Genes
   * **Gene** : represents a property of an individual
-  * **Offspring** : or child is the product of a __crossover__ between two randomly (but high ranked) selected individuals swapping some of their Gene(s)
+  * **Offspring** : or child is the product of a crossover between two randomly (but highly ranked) selected individuals swapping some of their Gene(s)
   * **Next generation** : is the stochastically altered current population
 * Genetic - operators: 
   * **Replication** : the process of reproducing (unchanged) a given chromosome of an individual
