@@ -33,12 +33,12 @@ These combinations need to be excluded whenever a new chromosome appears!
 
 ### Full representation for the grid:
 #### One chromosome
-The inputs are the following:
-* number of Courts (e.g.: 4)
-* number of timeslots (e.g.: 6) - they start at 8pm
-* number of players (e.g.: 7)
+The example inputs are the following:
+* number of Courts : 4
+* number of timeslots : 6 & start at 8pm
+* number of players : 7
 
-It can be represented by a chromosome of size 11 having the following features:
+It can be represented by a chromosome of size 11 having the following Gene/features:
 * feature 0 : Player 1 : 3 sig. bits, highest valid: 110 (7 players max)
 * feature 1 : Player 2 : 3 sig. bits, highest valid: 110 (7 players max)
 * feature 2 : Court    : 2 sig. bits, highest valid:  11 (4 Courts max)
