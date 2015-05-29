@@ -1,4 +1,4 @@
-* [Terminology](Terminology)
+* [Terminology](Introduction : Evolutionary methods & application)
 * [Feature (Gene) translation into Bitfield](Feature (Gene) translation into Bitfield)
 * [Fitness calculation](FitnessCalculation)
 * [Inputs](Inputs)
