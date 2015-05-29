@@ -11,7 +11,7 @@
   * **Mutation** : Each gene in the chromosome is given a small chance of being changed
 * Squash:
   * **Grid** : (individual) is a list of Courts showing the Matches between Players organized by Court & Timeslot
-  * **Court** : a place where two Players play a Match at a specific Timeslot
+  * **Court** : a place where two Players can play a Match within an existing Timeslot
   * **Timeslot** : a time span belonging to a specific Court where Players can have a Match
   * **Match** : a game between two players on a specific Court at a specific Timeslot (Chromosome)
-  * **Player** : a person participating to a Match with another Player on a specific Court at a specific Timeslot
+  * **Player** : a person participating to a Match with another Player on a specific Court within a specific Timeslot
