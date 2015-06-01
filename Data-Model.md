@@ -1,7 +1,7 @@
 # Data model
 ```javascript
 var player = {
-  name: "",
+  name: "Tzaphkiel",
   level: 0,
   preferedTS: "EARLY",
   preferedOponents: ["", ""],
@@ -10,7 +10,7 @@ var player = {
 }
 
 var court = {
-  name: "",
+  name: "One",
   numberTimeSlot: 3,
   startingTime: "8:00"
 }
