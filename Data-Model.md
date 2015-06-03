@@ -1,6 +1,17 @@
 # Data model
 ## Domain
 ```javascript
+var grid = [court, ...];
+var court = {
+  name: "One",
+  timeSlots: [timeslot, ...] # ordered
+};
+var timeslot = {
+  startTime: "20:00",
+  endTime: "20:40",
+  court: court1,
+  players: [player1, player2]
+};
 var player = {
   name: "Tzaphkiel",
   level: 0,
@@ -9,13 +20,6 @@ var player = {
   numberOfGames: 3,
   NumberOfChalenge: 1
 };
-
-var court = {
-  name: "One",
-  numberTimeSlot: 3,
-  startingTime: "8:00"
-};
-
 ```
 ## Genetics
 ```javascript
