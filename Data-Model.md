@@ -1,4 +1,5 @@
-# Data model - Domain
+# Data model
+## Domain
 ```javascript
 var player = {
   name: "Tzaphkiel",
@@ -15,10 +16,11 @@ var court = {
   startingTime: "8:00"
 };
 
-# Data model - Genetics
+```
+## Genetics
+```javascript
 var population = [Individual, ...];
 var individual = [chromosome, ...];
 var chromosome = [gene, ...];
 var gene = [1, 0, 1, 1, 1, 0, 1];
-
 ```
